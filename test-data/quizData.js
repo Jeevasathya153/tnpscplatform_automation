@@ -1,19 +1,19 @@
 const quizData = [
-    { answer: 'A. Gandhi' },
-    { answer: 'A. Delhi' },
-    { answer: 'A. Tiger' },
-    { answer: 'A. Mars' },
-    { answer: 'A. 28' },
-    { answer: 'A. Lotus' },
-    { answer: 'A. Tagore' },
-    { answer: 'A. Ganga' },
-    { answer: 'A. Indian' },
-    { answer: 'A. Peacock' },
-    { answer: 'A. Jan 26' },
-    { answer: 'A. Oxygen' },
-    { answer: 'A. Patel' },
-    { answer: 'A. Australia' },
-    { answer: 'A. Rupee' }
+    { answer: 'B. Dr. B.R. Ambedkar' },
+    { answer: 'B. 15 August 1947' },
+    { answer: 'A. Dr. Rajendra Prasad' },
+    { answer: 'B. Parliament' },
+    { answer: 'C. Isaac Newton' },
+    { answer: 'D. Vitamin D' },
+    { answer: 'C. Skin' },
+    { answer: 'B. Jawaharlal Nehru' },
+    { answer: 'C. Quit India Movement' },
+    { answer: 'B. Rupee' },
+    { answer: 'C. Oxygen' },
+    { answer: 'D. Mumbai' },
+    { answer: 'B. Chandragupta Maurya' },
+    { answer: 'C. Cell' },
+    { answer: 'B. Election Commission of India' }
 ];
 
 module.exports = { quizData };
